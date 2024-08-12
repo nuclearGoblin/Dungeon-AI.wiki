@@ -34,7 +34,7 @@ help
 
 ### help()
 
-/help - Lists available commands.
+**/help** - Lists available commands.
 
 * **Returns:**
   “””
@@ -59,7 +59,7 @@ link
 
 ### link(url, default=True, allguilds=False)
 
-/link - Links a character sheet to your user on this server. If already linked, modifies link settings.
+**/link** - Links a character sheet to your user on this server. If already linked, modifies link settings.
 
 * **Parameters:**
   * **url** (*str*) – The URL or token of your character sheet. (Required)
@@ -75,7 +75,7 @@ roll
 
 ### roll(dice='1d20', goal=None, private=False)
 
-/roll - Default: rolls 1d20. Rolls a number of dice with minimum, maximum, and modifier.
+**/roll** - Default: rolls 1d20. Rolls a number of dice with minimum, maximum, and modifier.
 
 * **Parameters:**
   * **dice** (*str*) – String representing the dice rolled, in format XdY+Z, XdY-Z, or XdY. (Default: 1d20)
@@ -91,7 +91,7 @@ unlink
 
 ### unlink(char)
 
-/unlink - Unlink one or more characters from yourself.
+**/unlink** - Unlink one or more characters from yourself.
 
 * **Parameters:**
   **char** (*str*) – ‘all’, ‘guild’, a character ID, or a comma-separated list of IDs. (Required)
@@ -105,7 +105,7 @@ view
 
 ### view(char='guild', private=True)
 
-/view - View a list of your characters.
+**/view** - View a list of your characters.
 
 * **Parameters:**
   * **char** (*str*) – ‘all’, ‘guild’, ID,  or comma-separated list of IDs of characters you wish to view. (Default: guild)

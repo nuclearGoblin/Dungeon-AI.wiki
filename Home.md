@@ -1,10 +1,11 @@
 <!-- Dungeon AI documentation master file, created by
 sphinx-quickstart on Mon Jun 17 21:53:44 2024.
 You can adapt this file completely to your liking, but it should at least
-contain the root `toctree` directive. -->
+contain the root `toctree` directive.
 
-# Welcome to Dungeon AI’s documentation!
-
+######################################
+Welcome to Dungeon AI's documentation!
+###################################### -->
 <!-- .. autosummary::
    :toctree: _autosummary
    :template: custom-module-template.rst
@@ -22,23 +23,18 @@ contain the root `toctree` directive. -->
 .. * :ref:`modindex`
 .. * :ref:`search` -->
 
-## Commands
+# Commands
 
-* [help]()
-* [link]()
-* [roll]()
-* [unlink]()
-* [view]()
+Below are DungeonAI’s commands. The bot relies on slash commands; this means, for example, that you can run help() by typing “/help”.
 
-<a id="help"></a>
+<!-- _help:
 
-### help
-
-/help
+help
+**** -->
 
 ### help()
 
-Lists available commands.
+/help - Lists available commands.
 
 * **Returns:**
   “””
@@ -56,15 +52,14 @@ Lists available commands.
   ”””
   <br/>
 
-<a id="link"></a>
+<!-- _link:
 
-### link
-
-/link
+link
+**** -->
 
 ### link(url, default=True, allguilds=False)
 
-Links a character sheet to your user on this server. If already linked, modifies link settings.
+/link - Links a character sheet to your user on this server. If already linked, modifies link settings.
 
 * **Parameters:**
   * **url** (*str*) – The URL or token of your character sheet. (Required)
@@ -73,15 +68,14 @@ Links a character sheet to your user on this server. If already linked, modifies
 * **Returns:**
   Message indicating the character ID, guild association status, and default status.
 
-<a id="roll"></a>
+<!-- _roll:
 
-### roll
-
-/roll
+roll
+**** -->
 
 ### roll(dice='1d20', goal=None, private=False)
 
-Default: rolls 1d20. Rolls a number of dice with minimum, maximum, and modifier.
+/roll - Default: rolls 1d20. Rolls a number of dice with minimum, maximum, and modifier.
 
 * **Parameters:**
   * **dice** (*str*) – String representing the dice rolled, in format XdY+Z, XdY-Z, or XdY. (Default: 1d20)
@@ -90,30 +84,28 @@ Default: rolls 1d20. Rolls a number of dice with minimum, maximum, and modifier.
 * **Returns:**
   Message indicating the rolled value and, if a goal was provided, whether it was a success or failure.
 
-<a id="unlink"></a>
+<!-- _unlink:
 
-### unlink
-
-/unlink
+unlink
+****** -->
 
 ### unlink(char)
 
-Unlink one or more characters from yourself.
+/unlink - Unlink one or more characters from yourself.
 
 * **Parameters:**
   **char** (*str*) – ‘all’, ‘guild’, a character ID, or a comma-separated list of IDs. (Required)
 * **Returns:**
   Message indicating successfully removed data and data that was requested to be moved but was not present.
 
-<a id="view"></a>
+<!-- _view:
 
-### view
-
-/view
+view
+**** -->
 
 ### view(char='guild', private=True)
 
-View a list of your characters.
+/view - View a list of your characters.
 
 * **Parameters:**
   * **char** (*str*) – ‘all’, ‘guild’, ID,  or comma-separated list of IDs of characters you wish to view. (Default: guild)

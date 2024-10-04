@@ -78,7 +78,8 @@ roll
 **/roll** - Default: rolls 1d20. Rolls a number of dice with minimum, maximum, and modifier.
 
 * **Parameters:**
-  * **dice** (*str*) – String representing the dice rolled, in format XdY+Z, XdY-Z, or XdY. (Default: 1d20)
+  * **parameter** – String representing the dice modifier to be rolled, in format skillname+statname+X or -X. (Default: 0).
+    Calls your default character if non-numeric values are provided.
   * **goal** (*int*) – Value to meet or exceed when rolling. Reports back success/failure if given. (Optional)
   * **private** (*bool*) – Hide your roll and result from other users. (Default: False)
 * **Returns:**

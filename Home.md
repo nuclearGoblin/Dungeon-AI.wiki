@@ -73,9 +73,9 @@ link
 roll
 **** -->
 
-### roll(dice='1d20', goal=None, private=False)
+### roll(modifier='', goal=None, private=False)
 
-**/roll** - Default: rolls 1d20. Rolls a number of dice with minimum, maximum, and modifier.
+**/roll** - Default: rolls 1d20 with no modifier. Rolls 1d20 with the provided modifier.
 
 * **Parameters:**
   * **parameter** – String representing the dice modifier to be rolled, in format skillname+statname+X or -X. (Default: 0).
